@@ -1,0 +1,29 @@
+{
+ "at_utc": "2026-12-06 10:52:00",
+ "run_id": "47639659754",
+ "primary": "publicnode",
+ "failover": {
+  "chain": [
+   "publicnode"
+  ],
+  "switches": []
+ },
+ "window": {
+  "head": 26570657,
+  "discovery": [
+   26566743,
+   26567042
+  ],
+  "watch": [
+   26567043,
+   26570642
+  ]
+ },
+ "integrity": null,
+ "steps_failed": {
+  "ingest_watch": "RpcError: HTTP 403: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"A maximum of 10 addresses is allowed. No limit on"
+ },
+ "skipped": null,
+ "error": null,
+ "headline": {}
+}
