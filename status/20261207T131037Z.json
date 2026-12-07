@@ -1,0 +1,27 @@
+{
+ "at_utc": "2026-12-07 13:10:37",
+ "run_id": "47814426732",
+ "primary": "drpc",
+ "failover": {
+  "chain": [
+   "drpc"
+  ],
+  "switches": []
+ },
+ "window": {
+  "head": 26578198,
+  "discovery": [
+   26574284,
+   26574583
+  ],
+  "watch": [
+   26574584,
+   26578183
+  ]
+ },
+ "integrity": null,
+ "steps_failed": {},
+ "skipped": null,
+ "error": null,
+ "headline": {}
+}
