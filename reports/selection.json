@@ -1,0 +1,28 @@
+{
+ "ethereum": {
+  "ranked": [
+   "drpc",
+   "publicnode"
+  ],
+  "primary": "drpc",
+  "verifier": "publicnode",
+  "ranges": {
+   "drpc": 10,
+   "publicnode": 1
+  }
+ },
+ "base": {
+  "ranked": [
+   "private-1",
+   "drpc",
+   "publicnode"
+  ],
+  "primary": "private-1",
+  "verifier": "drpc",
+  "ranges": {
+   "private-1": 500,
+   "drpc": 100,
+   "publicnode": 1
+  }
+ }
+}
