@@ -1,0 +1,395 @@
+{
+ "at_utc": "2026-12-19 08:18:23",
+ "results": [
+  {
+   "chain": "ethereum",
+   "provider": "publicnode",
+   "ok": true,
+   "errors": [],
+   "host": "https://ethereum-rpc.publicnode.com",
+   "head": 26663157,
+   "latency_p50_ms": 86,
+   "latency_p95_ms": 90,
+   "burst_30_errors": 0,
+   "headers_linked": true,
+   "logs_by_range": {
+    "1": {
+     "ok": true,
+     "seconds": 0.31,
+     "logs": 709,
+     "error": null
+    },
+    "10": {
+     "ok": false,
+     "seconds": 0.09,
+     "logs": null,
+     "error": "RpcError: Please specify an address in your request or, to remove restrictions, order a dedicated full node here: https://www.alln"
+    }
+   },
+   "max_log_range_blocks": 1,
+   "block_depth_ok": {
+    "10000": true,
+    "100000": true,
+    "1000000": true
+   },
+   "agreement_block_window": [
+    26663057,
+    26663059
+   ],
+   "agrees_with_majority": true,
+   "agreement_log_count": 2567
+  },
+  {
+   "chain": "ethereum",
+   "provider": "llamarpc",
+   "ok": false,
+   "errors": [
+    "RpcError: HTTP 525: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-"
+   ],
+   "host": "https://eth.llamarpc.com"
+  },
+  {
+   "chain": "ethereum",
+   "provider": "cloudflare",
+   "ok": true,
+   "errors": [],
+   "host": "https://cloudflare-eth.com",
+   "head": 26663158,
+   "latency_p50_ms": 119,
+   "latency_p95_ms": 236,
+   "burst_30_errors": 0,
+   "headers_linked": true,
+   "logs_by_range": {
+    "1": {
+     "ok": true,
+     "seconds": 0.58,
+     "logs": 318,
+     "error": null
+    },
+    "10": {
+     "ok": true,
+     "seconds": 0.8,
+     "logs": 3938,
+     "error": null
+    },
+    "100": {
+     "ok": false,
+     "seconds": 0.56,
+     "logs": null,
+     "error": "RpcError: query returns too many logs, narrow your filter: 20000"
+    }
+   },
+   "max_log_range_blocks": 10,
+   "block_depth_ok": {
+    "10000": true,
+    "100000": true,
+    "1000000": true
+   },
+   "agreement_block_window": [
+    26663057,
+    26663059
+   ],
+   "agrees_with_majority": true,
+   "agreement_log_count": 2567
+  },
+  {
+   "chain": "ethereum",
+   "provider": "ankr",
+   "ok": false,
+   "errors": [
+    "RpcError: malformed or mismatched JSON-RPC response: {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You mu"
+   ],
+   "host": "https://rpc.ankr.com"
+  },
+  {
+   "chain": "ethereum",
+   "provider": "drpc",
+   "ok": true,
+   "errors": [],
+   "host": "https://eth.drpc.org",
+   "head": 26663159,
+   "latency_p50_ms": 70,
+   "latency_p95_ms": 75,
+   "burst_30_errors": 0,
+   "headers_linked": true,
+   "logs_by_range": {
+    "1": {
+     "ok": true,
+     "seconds": 0.14,
+     "logs": 420,
+     "error": null
+    },
+    "10": {
+     "ok": true,
+     "seconds": 0.19,
+     "logs": 4220,
+     "error": null
+    },
+    "100": {
+     "ok": false,
+     "seconds": 0.18,
+     "logs": null,
+     "error": "RpcError: query exceeds max results 20000, retry with the range 26662659-26662702"
+    }
+   },
+   "max_log_range_blocks": 10,
+   "block_depth_ok": {
+    "10000": true,
+    "100000": true,
+    "1000000": true
+   },
+   "agreement_block_window": [
+    26663057,
+    26663059
+   ],
+   "agrees_with_majority": true,
+   "agreement_log_count": 2567
+  },
+  {
+   "chain": "ethereum",
+   "provider": "1rpc",
+   "ok": false,
+   "errors": [
+    "headers: RpcError: HTTP 429: {\"codespace\":\"api\",\"code\":111,\"error\":\"too many requests from this address\",\"scheme\":\"budget\",\"accep"
+   ],
+   "host": "https://1rpc.io",
+   "head": 26663159,
+   "latency_p50_ms": 109,
+   "latency_p95_ms": 342,
+   "burst_30_errors": 0,
+   "headers_linked": false,
+   "logs_by_range": {
+    "1": {
+     "ok": false,
+     "seconds": 0.21,
+     "logs": null,
+     "error": "RpcError: method not available"
+    }
+   },
+   "max_log_range_blocks": 0,
+   "block_depth_ok": {
+    "10000": false,
+    "100000": true,
+    "1000000": true
+   }
+  },
+  {
+   "chain": "ethereum",
+   "provider": "private-1",
+   "ok": false,
+   "errors": [
+    "RpcError: transport error: URLError"
+   ],
+   "host": "(secret)"
+  },
+  {
+   "chain": "ethereum",
+   "provider": "private-2",
+   "ok": false,
+   "errors": [
+    "RpcError: transport error: URLError"
+   ],
+   "host": "(secret)"
+  },
+  {
+   "chain": "base",
+   "provider": "base-official",
+   "ok": false,
+   "errors": [],
+   "host": "https://mainnet.base.org",
+   "head": 72389436,
+   "latency_p50_ms": 81,
+   "latency_p95_ms": 87,
+   "burst_30_errors": 0,
+   "headers_linked": true,
+   "logs_by_range": {
+    "1": {
+     "ok": false,
+     "seconds": 0.07,
+     "logs": null,
+     "error": "RpcError: HTTP 429: {\"jsonrpc\":\"2.0\",\"id\":53,\"error\":{\"code\":-32011,\"message\":\"request limit reached\"}}"
+    }
+   },
+   "max_log_range_blocks": 0,
+   "block_depth_ok": {
+    "10000": true,
+    "100000": true,
+    "1000000": true
+   }
+  },
+  {
+   "chain": "base",
+   "provider": "publicnode",
+   "ok": true,
+   "errors": [],
+   "host": "https://base-rpc.publicnode.com",
+   "head": 72389459,
+   "latency_p50_ms": 91,
+   "latency_p95_ms": 192,
+   "burst_30_errors": 0,
+   "headers_linked": true,
+   "logs_by_range": {
+    "1": {
+     "ok": true,
+     "seconds": 0.11,
+     "logs": 16,
+     "error": null
+    },
+    "10": {
+     "ok": false,
+     "seconds": 0.09,
+     "logs": null,
+     "error": "RpcError: Please specify an address in your request or, to remove restrictions, order a dedicated full node here: https://www.alln"
+    }
+   },
+   "max_log_range_blocks": 1,
+   "block_depth_ok": {
+    "10000": true,
+    "100000": true,
+    "1000000": true
+   },
+   "agreement_block_window": [
+    72389359,
+    72389361
+   ],
+   "agrees_with_majority": true,
+   "agreement_log_count": 148
+  },
+  {
+   "chain": "base",
+   "provider": "llamarpc",
+   "ok": false,
+   "errors": [
+    "RpcError: HTTP 525: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-"
+   ],
+   "host": "https://base.llamarpc.com"
+  },
+  {
+   "chain": "base",
+   "provider": "ankr",
+   "ok": false,
+   "errors": [
+    "RpcError: malformed or mismatched JSON-RPC response: {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You mu"
+   ],
+   "host": "https://rpc.ankr.com"
+  },
+  {
+   "chain": "base",
+   "provider": "drpc",
+   "ok": false,
+   "errors": [
+    "headers: RpcError: HTTP 429: {\"id\":43,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade "
+   ],
+   "host": "https://base.drpc.org",
+   "head": 72389489,
+   "latency_p50_ms": 70,
+   "latency_p95_ms": 79,
+   "burst_30_errors": 0,
+   "headers_linked": false,
+   "logs_by_range": {
+    "1": {
+     "ok": false,
+     "seconds": 0.06,
+     "logs": null,
+     "error": "RpcError: HTTP 429: {\"id\":44,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade "
+    }
+   },
+   "max_log_range_blocks": 0,
+   "block_depth_ok": {
+    "10000": true,
+    "100000": true,
+    "1000000": true
+   }
+  },
+  {
+   "chain": "base",
+   "provider": "1rpc",
+   "ok": false,
+   "errors": [
+    "headers: RpcError: HTTP 410: {\"error\":\"This endpoint has been discontinued.\",\"message\":\"For an up to date list of available endpo"
+   ],
+   "host": "https://1rpc.io",
+   "head": 72389496,
+   "latency_p50_ms": 124,
+   "latency_p95_ms": 647,
+   "burst_30_errors": 0,
+   "headers_linked": false,
+   "logs_by_range": {
+    "1": {
+     "ok": true,
+     "seconds": 0.21,
+     "logs": 39,
+     "error": null
+    },
+    "10": {
+     "ok": true,
+     "seconds": 1.18,
+     "logs": 227,
+     "error": null
+    },
+    "100": {
+     "ok": false,
+     "seconds": 0.15,
+     "logs": null,
+     "error": "RpcError: eth_getLogs is limited to 0 - 50 blocks range"
+    }
+   },
+   "max_log_range_blocks": 10,
+   "block_depth_ok": {
+    "10000": true,
+    "100000": true,
+    "1000000": true
+   }
+  },
+  {
+   "chain": "base",
+   "provider": "private-1",
+   "ok": true,
+   "errors": [],
+   "host": "(secret)",
+   "head": 72389571,
+   "latency_p50_ms": 181,
+   "latency_p95_ms": 257,
+   "burst_30_errors": 0,
+   "headers_linked": true,
+   "logs_by_range": {
+    "1": {
+     "ok": true,
+     "seconds": 0.12,
+     "logs": 24,
+     "error": null
+    },
+    "10": {
+     "ok": true,
+     "seconds": 0.31,
+     "logs": 409,
+     "error": null
+    },
+    "100": {
+     "ok": true,
+     "seconds": 0.63,
+     "logs": 3722,
+     "error": null
+    },
+    "500": {
+     "ok": false,
+     "seconds": 0.14,
+     "logs": null,
+     "error": "RpcError: query exceeds max results 20000, retry with the range 72389071-72389413"
+    }
+   },
+   "max_log_range_blocks": 100,
+   "block_depth_ok": {
+    "10000": true,
+    "100000": true,
+    "1000000": true
+   },
+   "agreement_block_window": [
+    72389359,
+    72389361
+   ],
+   "agrees_with_majority": true,
+   "agreement_log_count": 148
+  }
+ ]
+}
