@@ -1,0 +1,46 @@
+{
+ "at_utc": "2026-12-19 09:01:20",
+ "run_id": "50464274983",
+ "primary": "drpc",
+ "failover": {
+  "chain": [
+   "drpc",
+   "publicnode"
+  ],
+  "switches": []
+ },
+ "window": {
+  "head": 26663171,
+  "discovery": [
+   26659257,
+   26659556
+  ],
+  "watch": [
+   26659557,
+   26663202
+  ]
+ },
+ "integrity": {
+  "steps_failed": [],
+  "receipts_inconsistent": 0,
+  "chainlink_failed": false,
+  "second_provider_failed": false,
+  "state_check_failed": false
+ },
+ "steps_failed": {},
+ "skipped": null,
+ "error": null,
+ "headline": {
+  "window blocks (discovery + watch)": "300 + 3600",
+  "pools watched": 33,
+  "receipts stored / errors / inconsistent": "18641 / 0 / 0",
+  "trades (confirmed / mismatch)": "2562 (2396 / 166)",
+  "share of swap txs that became a trade": 0.2163,
+  "chainlink check": "pass",
+  "second provider check": true,
+  "balance-state check": "pass",
+  "cross-pool price deviation (median / max %)": "0.07064155180209582 / 1.1904389282824743",
+  "wallets with a confirmed trade": 1106,
+  "integrity": "no integrity problem found by the checks above"
+ }
+}
