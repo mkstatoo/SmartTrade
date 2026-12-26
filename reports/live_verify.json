@@ -1,0 +1,10 @@
+{
+ "at_utc": "2026-12-26 08:56:24",
+ "reports": [
+  {
+   "chain": "ethereum",
+   "passed": false,
+   "error": "RpcError: HTTP 429: Rate limiting threshold exceeded for the public endpoint, please wait before running more queries. T"
+  }
+ ]
+}
