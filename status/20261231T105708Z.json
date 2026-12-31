@@ -1,0 +1,27 @@
+{
+ "at_utc": "2026-12-31 10:57:08",
+ "run_id": "52941601158",
+ "primary": "cloudflare",
+ "failover": {
+  "chain": [
+   "cloudflare"
+  ],
+  "switches": []
+ },
+ "window": {
+  "head": 26749461,
+  "discovery": [
+   26745547,
+   26745846
+  ],
+  "watch": [
+   26745847,
+   26749566
+  ]
+ },
+ "integrity": null,
+ "steps_failed": {},
+ "skipped": null,
+ "error": null,
+ "headline": {}
+}
